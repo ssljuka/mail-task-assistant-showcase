@@ -41,4 +41,4 @@ Built for my own daily use and then generalized into a reusable template with a 
 
 ## Contact
 
-Interested in the code or a walkthrough? Message me on LinkedIn: <your LinkedIn URL>
+Interested in the code or a walkthrough? Message me on LinkedIn: https://www.linkedin.com/in/ssljuka/
