@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="900" height="380" fill="#ffffff"/>
+  <g fill="#eef3fb" stroke="#3b6ab5" stroke-width="1.5">
+    <rect x="30" y="40" width="150" height="64" rx="8"/>
+    <rect x="300" y="40" width="200" height="64" rx="8"/>
+    <rect x="620" y="40" width="200" height="64" rx="8"/>
+    <rect x="30" y="170" width="180" height="64" rx="8"/>
+    <rect x="620" y="170" width="200" height="64" rx="8"/>
+    <rect x="300" y="290" width="200" height="64" rx="8"/>
+  </g>
+  <g fill="#222" text-anchor="middle">
+    <text x="105" y="78">Gmail</text>
+    <text x="400" y="68">Google Apps Script</text><text x="400" y="90" font-size="12" fill="#555">logic, triggers, web app</text>
+    <text x="720" y="78">Gemini API</text>
+    <text x="120" y="198">Google Sheet</text><text x="120" y="220" font-size="12" fill="#555">tasks, status, log</text>
+    <text x="720" y="198">Telegram bot (you)</text><text x="720" y="220" font-size="12" fill="#555">Accept / Reject, commands</text>
+    <text x="400" y="318">Cloudflare Worker</text><text x="400" y="340" font-size="12" fill="#555">webhook relay</text>
+  </g>
+  <g stroke="#555" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M180 72H298"/>
+    <path d="M500 72H618"/>
+    <path d="M330 104L150 168" marker-start="url(#a)"/>
+    <path d="M500 96L650 168"/>
+    <path d="M720 234V322H502"/>
+    <path d="M400 290V106" stroke-dasharray="5 4"/>
+  </g>
+  <g font-size="12" fill="#555" text-anchor="middle">
+    <text x="240" y="64">read</text>
+    <text x="560" y="64">extract</text>
+    <text x="215" y="130">store</text>
+    <text x="610" y="126">propose, remind</text>
+    <text x="640" y="316">button press</text>
+    <text x="420" y="205" text-anchor="start">forward to web app</text>
+  </g>
+</svg>
